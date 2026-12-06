@@ -514,82 +514,6 @@
     {
      "path": "ev_asu_08e.jpg",
      "bytes": 17848
-    },
-    {
-     "path": "ev_asu_h02a.jpg",
-     "bytes": 16772
-    },
-    {
-     "path": "ev_asu_h02b.jpg",
-     "bytes": 16623
-    },
-    {
-     "path": "ev_asu_h02c.jpg",
-     "bytes": 16752
-    },
-    {
-     "path": "ev_asu_h02c2.jpg",
-     "bytes": 16675
-    },
-    {
-     "path": "ev_asu_h02c3.jpg",
-     "bytes": 16777
-    },
-    {
-     "path": "ev_asu_h02c4.jpg",
-     "bytes": 16801
-    },
-    {
-     "path": "ev_asu_h02d.jpg",
-     "bytes": 16801
-    },
-    {
-     "path": "ev_asu_h02e.jpg",
-     "bytes": 16801
-    },
-    {
-     "path": "ev_asu_h02e2.jpg",
-     "bytes": 16801
-    },
-    {
-     "path": "ev_asu_h02e3.jpg",
-     "bytes": 16801
-    },
-    {
-     "path": "ev_asu_h02e4.jpg",
-     "bytes": 16801
-    },
-    {
-     "path": "ev_asu_h02e5.jpg",
-     "bytes": 16801
-    },
-    {
-     "path": "ev_asu_h02e6.jpg",
-     "bytes": 16801
-    },
-    {
-     "path": "ev_asu_h02f.jpg",
-     "bytes": 16801
-    },
-    {
-     "path": "ev_asu_h02g.jpg",
-     "bytes": 16801
-    },
-    {
-     "path": "ev_asu_h02g2.jpg",
-     "bytes": 16801
-    },
-    {
-     "path": "ev_asu_h02h.jpg",
-     "bytes": 16801
-    },
-    {
-     "path": "ev_asu_h02i.jpg",
-     "bytes": 16801
-    },
-    {
-     "path": "ev_asu_h02j.jpg",
-     "bytes": 16801
     }
    ],
    "totalBytes": 854469
@@ -761,34 +685,6 @@
     {
      "path": "ev_hiy_07c.jpg",
      "bytes": 10074
-    },
-    {
-     "path": "ev_hiy_h03a.jpg",
-     "bytes": 15293
-    },
-    {
-     "path": "ev_hiy_h03b.jpg",
-     "bytes": 15289
-    },
-    {
-     "path": "ev_hiy_h03c.jpg",
-     "bytes": 15234
-    },
-    {
-     "path": "ev_hiy_h03d.jpg",
-     "bytes": 15318
-    },
-    {
-     "path": "ev_hiy_h03e.jpg",
-     "bytes": 15369
-    },
-    {
-     "path": "ev_hiy_h03f.jpg",
-     "bytes": 15329
-    },
-    {
-     "path": "ev_hiy_h03g.jpg",
-     "bytes": 15342
     }
    ],
    "totalBytes": 761729
@@ -900,22 +796,6 @@
     {
      "path": "ev_sio_07c.jpg",
      "bytes": 16048
-    },
-    {
-     "path": "ev_sio_h03a.jpg",
-     "bytes": 15178
-    },
-    {
-     "path": "ev_sio_h03a2.jpg",
-     "bytes": 15645
-    },
-    {
-     "path": "ev_sio_h03b.jpg",
-     "bytes": 15183
-    },
-    {
-     "path": "ev_sio_h03b2.jpg",
-     "bytes": 15644
     }
    ],
    "totalBytes": 461388
@@ -1015,14 +895,6 @@
     {
      "path": "ev_kan_06e.jpg",
      "bytes": 16234
-    },
-    {
-     "path": "ev_kan_h04a.jpg",
-     "bytes": 14326
-    },
-    {
-     "path": "ev_kan_h04b.jpg",
-     "bytes": 14279
     }
    ],
    "totalBytes": 413067
